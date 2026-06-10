@@ -1,0 +1,20 @@
+streamlit
+pandas
+openpyxl
+python-docx
+feedparser
+requests
+beautifulsoup4
+python-dateutil
+pydantic
+plotly
+scikit-learn
+rapidfuzz
+langdetect
+PyYAML
+python-dotenv
+pytest
+
+# Optional (uncomment for Hugging Face sentiment model):
+# transformers
+# torch

@@ -1,0 +1,49 @@
+sources:
+  talkwalker_export:
+    name: Talkwalker Export
+    requires_api_key: false
+    enabled_by_default: true
+  manual_csv:
+    name: Manuel CSV
+    requires_api_key: false
+    enabled_by_default: true
+  manual_xlsx:
+    name: Manuel XLSX
+    requires_api_key: false
+    enabled_by_default: true
+  rss:
+    name: Google/Talkwalker Alerts RSS
+    requires_api_key: false
+    enabled_by_default: true
+  gdelt:
+    name: GDELT DOC API
+    requires_api_key: false
+    enabled_by_default: true
+  reddit:
+    name: Reddit API
+    requires_api_key: true
+    env_keys: [REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET]
+  youtube:
+    name: YouTube Data API
+    requires_api_key: true
+    env_keys: [YOUTUBE_API_KEY]
+    quota_note: YouTube API ücretsiz kota sınırlıdır
+  bluesky:
+    name: Bluesky searchPosts
+    requires_api_key: false
+    optional_auth: true
+  mastodon:
+    name: Mastodon Search
+    requires_api_key: false
+    optional_auth: true
+  manual_url:
+    name: Manuel URL Import
+    requires_api_key: false
+    enabled_by_default: true
+
+unsupported:
+  - twitter
+  - x
+  - instagram
+  - linkedin
+  - tiktok

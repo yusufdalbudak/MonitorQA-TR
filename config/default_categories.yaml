@@ -1,0 +1,40 @@
+categories:
+  "Fiyat / Pahalılık":
+    keywords: [pahalı, fiyat, zam, ucuz, indirim yok, pahalılık, etiket, kasa fiyatı]
+    weight: 10
+  "Kasa / Sıra":
+    keywords: [kasa, sıra, bekledik, bekleme, kasada, bitik, sistem çöktü, pos]
+    weight: 10
+  "Personel Deneyimi":
+    keywords: [personel, çalışan, yardımcı, ilgisiz, saygısız, kasiyer, güler yüz]
+    weight: 9
+  "Ürün Kalitesi":
+    keywords: [kalite, bayat, küflü, bozuk, tarihi geçmiş, çürük, kalitesiz]
+    weight: 9
+  "Stok / Bulunurluk":
+    keywords: [stok, bulunamadı, tükendi, raflarda yok, eksik ürün]
+    weight: 8
+  "Online Sipariş / Teslimat":
+    keywords: [sipariş, teslimat, kargo, online, eksik geldi, teslim edilmedi, iade]
+    weight: 10
+  "Kampanya / İndirim":
+    keywords: [kampanya, indirim, promosyon, fırsat, broşür]
+    weight: 8
+  "Şube / Mağaza Deneyimi":
+    keywords: [mağaza, şube, avm, otopark, hijyen, temizlik]
+    weight: 8
+  "Kurumsal / Haber":
+    keywords: [açıklama, ortaklık, yatırım, ceo, basın, duyuru]
+    weight: 7
+  "Yurt Dışı / Alakasız":
+    keywords: [paris, france, fransa, ispanya, spain, roma, global]
+    weight: 6
+  "Rakip Karşılaştırması":
+    keywords: [migros, bim, a101, leclerc, rakip, karşılaştırma]
+    weight: 7
+  "Kriz / İtibar Riski":
+    keywords: [skandal, boykot, dava, zehirlenme, ifşa, kvkk, veri sızıntısı]
+    weight: 10
+  "Diğer":
+    keywords: []
+    weight: 1

@@ -1,0 +1,78 @@
+templates:
+  carrefoursa:
+    brand_name: carrefoursa
+    display_name: CarrefourSA
+    sector: Perakende
+    country_focus: Türkiye
+    notes: Örnek firma profili — exclusion ve sentiment QA testleri için
+    include:
+      - carrefoursa
+      - carrefour sa
+      - carrefour
+      - carrefour sabancı
+    exclude:
+      - paris
+      - roma*
+      - rome
+      - france
+      - fransa
+      - ispanya*
+      - spain
+      - leclerc
+      - delhaize
+      - waitrose
+      - bompard
+      - pudu
+      - branches
+      - arbre*
+      - karsan otonom*
+      - akaryakıt istasyonu
+    exception:
+      - sabancı*
+      - carrefoursa
+      - türkiye
+      - istanbul
+      - ankara
+      - izmir
+      - mağaza
+      - kasa
+      - indirim
+      - sipariş
+      - teslimat
+      - stok
+    competitor:
+      - migros
+      - bim
+      - a101
+    risk:
+      - boykot
+      - zehirlenme
+      - dava
+      - mahkeme
+      - ceza
+      - skandal
+      - rezalet
+      - mağdur
+      - dolandırıcılık
+      - ifşa
+      - yangın
+      - taciz
+      - ölüm
+      - yaralanma
+      - kvkk
+      - veri sızıntısı
+      - hacklendi
+    categories:
+      - Fiyat / Pahalılık
+      - Kasa / Sıra
+      - Personel Deneyimi
+      - Ürün Kalitesi
+      - Stok / Bulunurluk
+      - Online Sipariş / Teslimat
+      - Kampanya / İndirim
+      - Şube / Mağaza Deneyimi
+      - Kurumsal / Haber
+      - Yurt Dışı / Alakasız
+      - Rakip Karşılaştırması
+      - Kriz / İtibar Riski
+      - Diğer
